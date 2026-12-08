@@ -21,7 +21,7 @@ define(['pipAPI','pipScorer','underscore'], function(APIConstructor, Scorer, _) 
 		{
 			fullscreen:true, //Should we show the task in full screen? A Qualtrics-only feature because in the usual Minno, we can go full-screen right at the beginning of the study.
         
-			isTouch:true, //Set whether the task is on a touch device.
+			isTouch: window.navigator.maxTouchPoints > 0, //Detect whether the device supports touch input.
 			//Set the canvas of the task
 			canvas : {
 				maxWidth: 1800,
